@@ -1,0 +1,482 @@
+[
+  {
+    "f": "f01.mp3",
+    "poble": "todolella",
+    "peca": "A - 01 - Les Entraetes",
+    "origen": 58,
+    "durada_peca": 108,
+    "silenci": 0
+  },
+  {
+    "f": "f02.mp3",
+    "poble": "todolella",
+    "peca": "A - 02 - L’entrada del Ballet",
+    "origen": 14.32,
+    "durada_peca": 88.2,
+    "silenci": 0
+  },
+  {
+    "f": "f03.mp3",
+    "poble": "todolella",
+    "peca": "A - 03 - El Villano per Baix",
+    "origen": 13.03,
+    "durada_peca": 75.3,
+    "silenci": 0
+  },
+  {
+    "f": "f04.mp3",
+    "poble": "todolella",
+    "peca": "A - 04 - El Villano per Dalt",
+    "origen": 4.84,
+    "durada_peca": 43.4,
+    "silenci": 2.06
+  },
+  {
+    "f": "f05.mp3",
+    "poble": "todolella",
+    "peca": "A - 05 - El Ballet Nou",
+    "origen": 21.28,
+    "durada_peca": 52.8,
+    "silenci": 2.91
+  },
+  {
+    "f": "f06.mp3",
+    "poble": "todolella",
+    "peca": "A - 06 - El Tintaro",
+    "origen": 33.3,
+    "durada_peca": 78,
+    "silenci": 0
+  },
+  {
+    "f": "f07.mp3",
+    "poble": "todolella",
+    "peca": "A - 07 - El Villano de Pau i Bastó",
+    "origen": 14.89,
+    "durada_peca": 38.9,
+    "silenci": 1.4
+  },
+  {
+    "f": "f08.mp3",
+    "poble": "todolella",
+    "peca": "A - 08 - La Samarreta",
+    "origen": 18.92,
+    "durada_peca": 49.2,
+    "silenci": 0
+  },
+  {
+    "f": "f09.mp3",
+    "poble": "todolella",
+    "peca": "A - 09 - El Xerengue",
+    "origen": 11,
+    "durada_peca": 102.3,
+    "silenci": 0.36
+  },
+  {
+    "f": "f10.mp3",
+    "poble": "todolella",
+    "peca": "A - 10 - El Retaule",
+    "origen": 43.69,
+    "durada_peca": 71.9,
+    "silenci": 0
+  },
+  {
+    "f": "f11.mp3",
+    "poble": "todolella",
+    "peca": "A - 11 - La Filusvella",
+    "origen": 66,
+    "durada_peca": 102.5,
+    "silenci": 0
+  },
+  {
+    "f": "f12.mp3",
+    "poble": "todolella",
+    "peca": "A - 12 - El Mambrú",
+    "origen": 8.94,
+    "durada_peca": 54.4,
+    "silenci": 1.4
+  },
+  {
+    "f": "f13.mp3",
+    "poble": "todolella",
+    "peca": "A - 13 - El Torn",
+    "origen": 243,
+    "durada_peca": 356.2,
+    "silenci": 0
+  },
+  {
+    "f": "f14.mp3",
+    "poble": "todolella",
+    "peca": "A - 14 - Les Despedides",
+    "origen": 8.61,
+    "durada_peca": 76.1,
+    "silenci": 4.16
+  },
+  {
+    "f": "f15.mp3",
+    "poble": "todolella",
+    "peca": "B - 01 - Dansa de les Gitanetes",
+    "origen": 62.5,
+    "durada_peca": 110.5,
+    "silenci": 0
+  },
+  {
+    "f": "f16.mp3",
+    "poble": "todolella",
+    "peca": "B - 02 - Pujada i Baixada del Guió",
+    "origen": 12.64,
+    "durada_peca": 66.4,
+    "silenci": 0
+  },
+  {
+    "f": "f17.mp3",
+    "poble": "todolella",
+    "peca": "B - 03 - La Crida dels Matxos",
+    "origen": 2.6,
+    "durada_peca": 26,
+    "silenci": 0
+  },
+  {
+    "f": "f18.mp3",
+    "poble": "todolella",
+    "peca": "B - 04 - La Volta dels Matxos",
+    "origen": 26.78,
+    "durada_peca": 57.8,
+    "silenci": 0
+  },
+  {
+    "f": "f19.mp3",
+    "poble": "todolella",
+    "peca": "B - 05 - La Diablicada",
+    "origen": 22.74,
+    "durada_peca": 57.4,
+    "silenci": 0
+  },
+  {
+    "f": "f20.mp3",
+    "poble": "todolella",
+    "peca": "B - 07 - Diana",
+    "origen": 9.5,
+    "durada_peca": 35,
+    "silenci": 0.61
+  },
+  {
+    "f": "f21.mp3",
+    "poble": "todolella",
+    "peca": "B - 08 - La Cercavila del Migdia",
+    "origen": 3.32,
+    "durada_peca": 28.2,
+    "silenci": 0.65
+  },
+  {
+    "f": "f22.mp3",
+    "poble": "todolella",
+    "peca": "B - 09 - El Començament del Ball Rodat",
+    "origen": 6.29,
+    "durada_peca": 42.9,
+    "silenci": 0
+  },
+  {
+    "f": "f23.mp3",
+    "poble": "todolella",
+    "peca": "B - 10 - Les Jotes del Ball Rodat",
+    "origen": 38.5,
+    "durada_peca": 130.5,
+    "silenci": 0
+  },
+  {
+    "f": "f24.mp3",
+    "poble": "todolella",
+    "peca": "B - 11 - El Pas-Doble després del Ball Rodat",
+    "origen": 4.76,
+    "durada_peca": 27.6,
+    "silenci": 1.45
+  },
+  {
+    "f": "f25.mp3",
+    "poble": "todolella",
+    "peca": "B - 12 - Tonades d’Albaes",
+    "origen": 19,
+    "durada_peca": 198.6,
+    "silenci": 0
+  },
+  {
+    "f": "f26.mp3",
+    "poble": "todolella",
+    "peca": "B - 13 - Tonades de Jota",
+    "origen": 204,
+    "durada_peca": 262.6,
+    "silenci": 0
+  },
+  {
+    "f": "f27.mp3",
+    "poble": "todolella",
+    "peca": "B - 14 - Cançons de Batre",
+    "origen": 52.5,
+    "durada_peca": 133.3,
+    "silenci": 1.63
+  },
+  {
+    "f": "f28.mp3",
+    "poble": "morella",
+    "peca": "01 - Gegants, traspasset i fandango",
+    "origen": 47.5,
+    "durada_peca": 119.6,
+    "silenci": 0
+  },
+  {
+    "f": "f29.mp3",
+    "poble": "morella",
+    "peca": "02 - Pujar i baixar la vila",
+    "origen": 52.5,
+    "durada_peca": 105.2,
+    "silenci": 0
+  },
+  {
+    "f": "f30.mp3",
+    "poble": "morella",
+    "peca": "03 - Tocata comú de processó",
+    "origen": 35.43,
+    "durada_peca": 99.3,
+    "silenci": 0
+  },
+  {
+    "f": "f31.mp3",
+    "poble": "morella",
+    "peca": "04 - Representació de Sant Antoni 1.ª part",
+    "origen": 24.66,
+    "durada_peca": 51.6,
+    "silenci": 0
+  },
+  {
+    "f": "f32.mp3",
+    "poble": "morella",
+    "peca": "05 - Representació de Sant Antoni 2.ª part",
+    "origen": 95,
+    "durada_peca": 162.2,
+    "silenci": 0
+  },
+  {
+    "f": "f33.mp3",
+    "poble": "morella",
+    "peca": "06 - La «Santantonà»",
+    "origen": 39.35,
+    "durada_peca": 68.5,
+    "silenci": 0
+  },
+  {
+    "f": "f34.mp3",
+    "poble": "morella",
+    "peca": "07 - Albaes de Sant Antoni",
+    "origen": 38.95,
+    "durada_peca": 74.5,
+    "silenci": 0
+  },
+  {
+    "f": "f35.mp3",
+    "poble": "morella",
+    "peca": "08 - Pujar i baixar de Sant Antoni",
+    "origen": 103.5,
+    "durada_peca": 134,
+    "silenci": 0
+  },
+  {
+    "f": "f36.mp3",
+    "poble": "morella",
+    "peca": "09 - Diana amb tema de rogativa (Ave Maria)",
+    "origen": 30.8,
+    "durada_peca": 58,
+    "silenci": 2.05
+  },
+  {
+    "f": "f37.mp3",
+    "poble": "morella",
+    "peca": "10 - La degolla",
+    "origen": 18.81,
+    "durada_peca": 98.1,
+    "silenci": 0
+  },
+  {
+    "f": "f38.mp3",
+    "poble": "morella",
+    "peca": "11 - Eixides de missa - 1.ª i 2.ª",
+    "origen": 75.5,
+    "durada_peca": 124.2,
+    "silenci": 0
+  },
+  {
+    "f": "f39.mp3",
+    "poble": "morella",
+    "peca": "12 - Processó del Corpus - L’Arxiprestal",
+    "origen": 23.5,
+    "durada_peca": 105.5,
+    "silenci": 0
+  },
+  {
+    "f": "f40.mp3",
+    "poble": "morella",
+    "peca": "13 - Processó del Corpus - Sant Joan",
+    "origen": 20.5,
+    "durada_peca": 109.2,
+    "silenci": 1.37
+  },
+  {
+    "f": "f41.mp3",
+    "poble": "morella",
+    "peca": "14 - Processó del Cor de Jesús",
+    "origen": 10,
+    "durada_peca": 108.2,
+    "silenci": 3.06
+  },
+  {
+    "f": "f42.mp3",
+    "poble": "morella",
+    "peca": "15 - Eixida de missa de la Mare de Déu d’Agost",
+    "origen": 37.86,
+    "durada_peca": 68.6,
+    "silenci": 0
+  },
+  {
+    "f": "f43.mp3",
+    "poble": "morella",
+    "peca": "16 - Processó de la Mare de Déu d’Agost",
+    "origen": 34.5,
+    "durada_peca": 153.3,
+    "silenci": 0
+  },
+  {
+    "f": "f44.mp3",
+    "poble": "morella",
+    "peca": "17 - Dansa dels Pelegrins",
+    "origen": 39.25,
+    "durada_peca": 97.5,
+    "silenci": 0
+  },
+  {
+    "f": "f45.mp3",
+    "poble": "morella",
+    "peca": "18 - Passacarrer de les corregudes del Gall",
+    "origen": 3.73,
+    "durada_peca": 32.3,
+    "silenci": 0
+  },
+  {
+    "f": "f46.mp3",
+    "poble": "morella",
+    "peca": "19 - Corregudes del Gall",
+    "origen": 16.57,
+    "durada_peca": 45.7,
+    "silenci": 0
+  },
+  {
+    "f": "f47.mp3",
+    "poble": "morella",
+    "peca": "20 - Ball del Poll (Xiva de Morella)",
+    "origen": 8.65,
+    "durada_peca": 56.5,
+    "silenci": 0
+  },
+  {
+    "f": "f48.mp3",
+    "poble": "morella",
+    "peca": "21 - Diana n.º 1",
+    "origen": 3.42,
+    "durada_peca": 29.2,
+    "silenci": 0
+  },
+  {
+    "f": "f49.mp3",
+    "poble": "morella",
+    "peca": "22 - Passacarrer de l’«Abuelo» Garrafa",
+    "origen": 6.36,
+    "durada_peca": 33.6,
+    "silenci": 0
+  },
+  {
+    "f": "f50.mp3",
+    "poble": "morella",
+    "peca": "23 - Retreta de l’«Abuelo» Garrafa",
+    "origen": 39.43,
+    "durada_peca": 79.3,
+    "silenci": 0
+  },
+  {
+    "f": "f51.mp3",
+    "poble": "morella",
+    "peca": "24 - Diana n.º 2",
+    "origen": 35.2,
+    "durada_peca": 97,
+    "silenci": 0
+  },
+  {
+    "f": "f52.mp3",
+    "poble": "morella",
+    "peca": "25 - Passacarrer «Rallo i Ximo»",
+    "origen": 5.58,
+    "durada_peca": 55.8,
+    "silenci": 0
+  },
+  {
+    "f": "f53.mp3",
+    "poble": "morella",
+    "peca": "26 - Passacarrer de pastor",
+    "origen": 3.93,
+    "durada_peca": 39.3,
+    "silenci": 0.64
+  },
+  {
+    "f": "f54.mp3",
+    "poble": "morella",
+    "peca": "27 - Passacarrer de les «Calçaes»",
+    "origen": 5.46,
+    "durada_peca": 29.6,
+    "silenci": 0
+  },
+  {
+    "f": "f55.mp3",
+    "poble": "morella",
+    "peca": "28 - Himne de Morella",
+    "origen": 25.1,
+    "durada_peca": 71,
+    "silenci": 0.41
+  },
+  {
+    "f": "f56.mp3",
+    "poble": "morella",
+    "peca": "29 - Dansa dels Oficis",
+    "origen": 25.1,
+    "durada_peca": 51,
+    "silenci": 0
+  },
+  {
+    "f": "f57.mp3",
+    "poble": "morella",
+    "peca": "30 - Dansa dels Esquiladors o Pelaires",
+    "origen": 36.71,
+    "durada_peca": 67.1,
+    "silenci": 0
+  },
+  {
+    "f": "f58.mp3",
+    "poble": "morella",
+    "peca": "31 - Dansa dels Teixidors",
+    "origen": 16.5,
+    "durada_peca": 165.9,
+    "silenci": 0
+  },
+  {
+    "f": "f59.mp3",
+    "poble": "morella",
+    "peca": "32 - Dansa dels Llauradors",
+    "origen": 34.5,
+    "durada_peca": 140.1,
+    "silenci": 0
+  },
+  {
+    "f": "f60.mp3",
+    "poble": "morella",
+    "peca": "33 - Dansa dels «Torneros»",
+    "origen": 61.5,
+    "durada_peca": 126.5,
+    "silenci": 0
+  }
+]

@@ -25,3 +25,8 @@ copies/
 # Ids nous per a enganxar al full (es regenera en cada publicacio)
 ids_nous.csv
 badges_nous.csv
+
+# Àudio d'origen del joc d'endevinar pobles: 614 MB de gravacions senceres
+# baixades de Drive. NO es versiona. El que sí que va al repositori són els
+# fragments de 20 s que en trau eines/tallar_fragments.mjs, a joc/fragments/.
+musica/

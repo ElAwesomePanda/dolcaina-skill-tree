@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Todolella o Morella? — Taller de Dolçaina i Tabalet</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
+
+:root {
+  --bg: #0e0c08;
+  --bg2: #171410;
+  --gold: #c9a84c;
+  --gold-light: #e8c87a;
+  --gold-dim: #7a6430;
+  --cream: #f0e6cc;
+  --cream-dim: #9a8e78;
+  --green: #4a8c5c;
+  --red: #8c4a4a;
+  --red-light: #c47a7a;
+
+  /* Un color per poble. Ixen tots dos de la paleta de l'arbre: el daurat de
+     sempre i el blau fred que allà distingeix els instruments de vent. Ací no
+     volen dir el mateix, només fan falta dos colors que convisquen. */
+  --todolella: #c9a84c;
+  --todolella-dim: #7a6430;
+  --morella: #8fb4cf;
+  --morella-dim: #5e7a93;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'Crimson Pro', Georgia, serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 16px 40px;
+}
+
+/* ── Capçalera ───────────────────────────────────────────────────────── */
+
+header { text-align: center; padding: 28px 0 18px; }
+
+.kicker {
+  font-family: 'Cinzel', serif;
+  font-size: 0.56rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+}
+h1 {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  margin: 6px 0 4px;
+  color: var(--gold);
+}
+.subtitol { font-style: italic; color: var(--cream-dim); font-size: 0.95rem; }
+
+/* ── Marcador ────────────────────────────────────────────────────────── */
+
+.marcador {
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  padding: 12px 0 22px;
+  font-family: 'Cinzel', serif;
+}
+.marcador div { text-align: center; }
+.marcador .xifra { font-size: 1.25rem; color: var(--gold-light); }
+.marcador .etiqueta {
+  font-size: 0.5rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-top: 2px;
+}
+
+/* ── Targeta ─────────────────────────────────────────────────────────── */
+
+main {
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg2);
+  border: 1px solid var(--gold-dim);
+  border-radius: 6px;
+  padding: 26px 22px;
+  text-align: center;
+}
+
+.ronda {
+  font-family: 'Cinzel', serif;
+  font-size: 0.52rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-bottom: 18px;
+}
+
+/* Un indicador de so que batega mentre sona. No és una visualització de
+   l'àudio: és una animació de CSS, perquè llegir el senyal de veritat obligaria
+   a la Web Audio API i a tocar el CORS sense cap guany per al joc. */
+.ones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 4px;
+  height: 46px;
+  margin: 10px 0 20px;
+}
+.ones span {
+  width: 4px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--gold-dim);
+  transition: background 0.3s;
+}
+body.sonant .ones span {
+  background: var(--gold);
+  animation: bategar 0.9s ease-in-out infinite alternate;
+}
+.ones span:nth-child(1) { animation-delay: 0s; }
+.ones span:nth-child(2) { animation-delay: .12s; }
+.ones span:nth-child(3) { animation-delay: .24s; }
+.ones span:nth-child(4) { animation-delay: .36s; }
+.ones span:nth-child(5) { animation-delay: .18s; }
+.ones span:nth-child(6) { animation-delay: .06s; }
+.ones span:nth-child(7) { animation-delay: .30s; }
+@keyframes bategar { from { height: 8px; } to { height: 42px; } }
+@media (prefers-reduced-motion: reduce) {
+  body.sonant .ones span { animation: none; height: 24px; }
+}
+
+.temps {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  color: var(--cream-dim);
+  margin-bottom: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Botons ──────────────────────────────────────────────────────────── */
+
+.opcions { display: flex; gap: 12px; margin-bottom: 14px; }
+
+button {
+  font-family: 'Cinzel', serif;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: border-color .2s, background .2s, color .2s;
+}
+
+.opcio {
+  flex: 1;
+  padding: 16px 8px;
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+  background: transparent;
+  border: 1px solid var(--gold-dim);
+  color: var(--cream);
+}
+.opcio[data-poble="todolella"] { border-color: var(--todolella-dim); }
+.opcio[data-poble="morella"]   { border-color: var(--morella-dim); }
+.opcio[data-poble="todolella"]:hover:not(:disabled) { background: rgba(201,168,76,0.1); border-color: var(--todolella); }
+.opcio[data-poble="morella"]:hover:not(:disabled)   { background: rgba(143,180,207,0.1); border-color: var(--morella); }
+.opcio:disabled { cursor: default; opacity: 0.45; }
+.opcio.encert { border-color: var(--green); background: rgba(74,140,92,0.14); color: #9fd4b0; opacity: 1; }
+.opcio.fallada { border-color: var(--red); background: rgba(140,74,74,0.14); color: var(--red-light); opacity: 1; }
+
+.secundaris { display: flex; gap: 10px; justify-content: center; }
+.menut {
+  padding: 9px 16px;
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid #3a3428;
+  color: var(--cream-dim);
+}
+.menut:hover:not(:disabled) { border-color: var(--gold-dim); color: var(--cream); }
+.menut:disabled { opacity: 0.3; cursor: default; }
+.menut.principal { border-color: var(--gold-dim); color: var(--gold); }
+.menut.principal:hover { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+
+/* ── Resultat ────────────────────────────────────────────────────────── */
+
+.resultat { margin-top: 20px; min-height: 76px; }
+.resultat.buit { visibility: hidden; }
+
+.veredicte {
+  font-family: 'Cinzel', serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.veredicte.be { color: var(--green); }
+.veredicte.mal { color: var(--red-light); }
+
+.era { font-size: 1.02rem; line-height: 1.45; }
+.era .poble {
+  font-family: 'Cinzel', serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 3px;
+}
+.era .poble.todolella { color: var(--todolella); }
+.era .poble.morella   { color: var(--morella); }
+
+/* ── Peu ─────────────────────────────────────────────────────────────── */
+
+footer {
+  margin-top: 26px;
+  text-align: center;
+  font-size: 0.72rem;
+  color: #4a4438;
+}
+footer a { color: var(--gold-dim); text-decoration: none; }
+footer a:hover { color: var(--gold); }
+
+.carregant, .error {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  color: var(--gold-dim);
+  padding: 40px 0;
+}
+.error { color: var(--red-light); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">Ateneu l'Ardada · Taller de Dolçaina i Tabalet</div>
+  <h1>Todolella o Morella?</h1>
+  <div class="subtitol">Escolta vint segons i endevina d'on és</div>
+</header>
+
+<div class="marcador">
+  <div><div class="xifra" id="encerts">0</div><div class="etiqueta">Encerts</div></div>
+  <div><div class="xifra" id="jugades">0</div><div class="etiqueta">Jugades</div></div>
+  <div><div class="xifra" id="ratxa">0</div><div class="etiqueta">Ratxa</div></div>
+  <div><div class="xifra" id="millor">0</div><div class="etiqueta">Millor</div></div>
+</div>
+
+<main id="taula">
+  <div class="carregant" id="carregant">Carregant els fragments…</div>
+</main>
+
+<footer>
+  <a href="../">← Tornar a l'arbre de fites</a>
+</footer>
+
+<script>
+'use strict';
+
+const CLAU = 'gitJocPobles';
+const NOMS = { todolella: 'La Todolella', morella: 'Morella' };
+
+// Quants fragments s'esperen abans de repetir-ne un. Amb 27 i 33 per poble,
+// 8 dona prou aire sense arriscar-se a quedar-se sense candidats.
+const MEMORIA = 8;
+
+let FRAGMENTS = [];
+let perPoble = { todolella: [], morella: [] };
+let recents = [];
+let actual = null;
+let respost = false;
+
+const audio = new Audio();
+audio.preload = 'auto';
+
+let marcador = { encerts: 0, jugades: 0, ratxa: 0, millor: 0 };
+
+// ─── Estat ───────────────────────────────────────────────────────────────
+
+function carregarMarcador() {
+  try {
+    const g = JSON.parse(localStorage.getItem(CLAU) || '{}');
+    for (const k of Object.keys(marcador)) if (typeof g[k] === 'number') marcador[k] = g[k];
+  } catch { /* si el localStorage no va, es juga igual sense recordar res */ }
+}
+function desarMarcador() {
+  try { localStorage.setItem(CLAU, JSON.stringify(marcador)); } catch { /* igual */ }
+}
+function pintarMarcador() {
+  encerts.textContent = marcador.encerts;
+  jugades.textContent = marcador.jugades;
+  ratxa.textContent   = marcador.ratxa;
+  millor.textContent  = marcador.millor;
+}
+
+// ─── Tria del fragment ───────────────────────────────────────────────────
+
+// El poble es tria PRIMER i al 50 %, i només després la peça.
+//
+// Si es triara un fragment a l'atzar d'entre tots, com que n'hi ha 27 de
+// Todolella i 33 de Morella, respondre «Morella» sempre encertaria el 55 % de
+// les vegades sense escoltar res, i els alumnes acabarien descobrint-ho.
+function seguent() {
+  const poble = Math.random() < 0.5 ? 'todolella' : 'morella';
+  const pot = perPoble[poble];
+  const lliures = pot.filter(f => !recents.includes(f.f));
+  const bossa = lliures.length ? lliures : pot;
+  const tria = bossa[Math.floor(Math.random() * bossa.length)];
+  recents.push(tria.f);
+  while (recents.length > MEMORIA) recents.shift();
+  return tria;
+}
+
+// ─── Ronda ───────────────────────────────────────────────────────────────
+
+function pintarTaula() {
+  taula.innerHTML = `
+    <div class="ronda">Ronda ${marcador.jugades + 1}</div>
+    <div class="ones"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="temps" id="temps">0:00 / 0:20</div>
+    <div class="opcions">
+      <button class="opcio" data-poble="todolella">La Todolella</button>
+      <button class="opcio" data-poble="morella">Morella</button>
+    </div>
+    <div class="secundaris">
+      <button class="menut" id="repetir">↻ Tornar a sentir</button>
+      <button class="menut principal" id="seguent" hidden>Següent →</button>
+    </div>
+    <div class="resultat buit" id="resultat"></div>`;
+
+  taula.querySelectorAll('.opcio').forEach(b =>
+    b.addEventListener('click', () => respondre(b.dataset.poble)));
+  document.getElementById('repetir').addEventListener('click', tocar);
+  document.getElementById('seguent').addEventListener('click', novaRonda);
+}
+
+function tocar() {
+  // A la primera ronda el botó diu «Començar», perquè res no ha sonat encara.
+  // En polsar-lo passa a ser el de repetir i ja es queda així.
+  const rep = document.getElementById('repetir');
+  if (rep) rep.textContent = '↻ Tornar a sentir';
+  audio.currentTime = 0;
+  // El navegador només deixa sonar després d'un gest de l'usuari. Ací sempre
+  // en ve un (el botó «Següent» o «Tornar a sentir»), així que la promesa
+  // només falla si el fitxer no carrega.
+  audio.play().then(() => document.body.classList.add('sonant'))
+              .catch(() => document.body.classList.remove('sonant'));
+}
+
+function novaRonda() {
+  respost = false;
+  actual = seguent();
+  pintarTaula();
+  audio.src = 'fragments/' + actual.f;
+  tocar();
+}
+
+function respondre(poble) {
+  if (respost) return;
+  respost = true;
+  audio.pause();
+  document.body.classList.remove('sonant');
+
+  const be = poble === actual.poble;
+  marcador.jugades++;
+  if (be) {
+    marcador.encerts++;
+    marcador.ratxa++;
+    if (marcador.ratxa > marcador.millor) marcador.millor = marcador.ratxa;
+  } else {
+    marcador.ratxa = 0;
+  }
+  desarMarcador();
+  pintarMarcador();
+
+  taula.querySelectorAll('.opcio').forEach(b => {
+    b.disabled = true;
+    if (b.dataset.poble === actual.poble) b.classList.add('encert');
+    else if (b.dataset.poble === poble) b.classList.add('fallada');
+  });
+
+  // Revelar quina peça era: ací és on el joc ensenya alguna cosa, no en
+  // encertar o fallar.
+  const r = document.getElementById('resultat');
+  r.classList.remove('buit');
+  r.innerHTML = `
+    <div class="veredicte ${be ? 'be' : 'mal'}">${be ? '✓ Encertat' : '✗ Fallat'}</div>
+    <div class="era">
+      <span class="poble ${actual.poble}">${NOMS[actual.poble]}</span>
+      ${actual.peca.replace(/^[AB] - \d+ - |^\d+ - /, '')}
+    </div>`;
+
+  document.getElementById('seguent').hidden = false;
+  document.getElementById('seguent').focus();
+}
+
+// ─── Comptador de temps ──────────────────────────────────────────────────
+
+audio.addEventListener('timeupdate', () => {
+  const t = document.getElementById('temps');
+  if (!t) return;
+  const s = Math.floor(audio.currentTime);
+  t.textContent = `0:${String(s).padStart(2, '0')} / 0:20`;
+});
+audio.addEventListener('ended', () => document.body.classList.remove('sonant'));
+audio.addEventListener('pause',  () => document.body.classList.remove('sonant'));
+
+// ─── Teclat ──────────────────────────────────────────────────────────────
+
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (!respost && (e.key === '1' || e.key === 'ArrowLeft'))  { respondre('todolella'); e.preventDefault(); }
+  if (!respost && (e.key === '2' || e.key === 'ArrowRight')) { respondre('morella');   e.preventDefault(); }
+  if (respost && (e.key === 'Enter' || e.key === ' '))       { novaRonda();            e.preventDefault(); }
+  if (e.key === 'r' || e.key === 'R') tocar();
+});
+
+// ─── Arrancada ───────────────────────────────────────────────────────────
+
+(async function init() {
+  carregarMarcador();
+  pintarMarcador();
+  try {
+    const res = await fetch('fragments.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    FRAGMENTS = await res.json();
+    for (const f of FRAGMENTS) (perPoble[f.poble] = perPoble[f.poble] || []).push(f);
+    if (!perPoble.todolella.length || !perPoble.morella.length) {
+      throw new Error('falten fragments d\'un dels dos pobles');
+    }
+    // La primera ronda NO sona sola: encara no hi ha hagut cap gest de
+    // l'usuari i el navegador la bloquejaria. Es mostra el botó i ja està.
+    actual = seguent();
+    pintarTaula();
+    audio.src = 'fragments/' + actual.f;
+    document.getElementById('repetir').textContent = '▶ Començar';
+  } catch (e) {
+    taula.innerHTML = `<div class="error">No he pogut carregar els fragments.<br>${e.message}</div>`;
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>

@@ -127,6 +127,8 @@ h1 {
 }
 .discourse-input:focus { outline: none; border-color: var(--gold-dim); }
 
+/* La gasten <button> i també algun <a> (vegeu el del joc): les dues línies
+   de display i text-decoration són per a l'enllaç i no molesten el botó. */
 .ctrl-btn {
   font-family: 'Cinzel', serif;
   font-size: 0.58rem;
@@ -139,6 +141,8 @@ h1 {
   border-radius: 2px;
   transition: all 0.2s;
   white-space: nowrap;
+  display: inline-block;
+  text-decoration: none;
 }
 .ctrl-btn:hover { background: rgba(201,168,76,0.1); }
 .ctrl-btn-danger { border-color: #6b3a3a; color: #c47a7a; }
@@ -877,6 +881,13 @@ h1 {
     <div style="flex:1"></div>
     <button class="ctrl-btn" onclick="jumpToLastUnlocked()">▶ Últim node</button>
     <button class="ctrl-btn" onclick="toggleMetronom()">♩ Mètronom</button>
+    <!-- Enllaç i no botó: així val el clic del mig i el menú del botó dret, i
+         no cal cap funció global més (vegeu docs/CLAUDE.md, regla 5).
+         El joc NO és un node a posta: no es completa mai, així que no pot ser
+         una fita, i si ho fora sumaria al denominador d'una barra de progrés
+         que ningú podria acabar. Mateix criteri que el metrònom.
+         Ruta relativa perquè valga igual en local i en producció. -->
+    <a class="ctrl-btn" href="joc/">♪ Endevina el poble</a>
     <button class="ctrl-btn ctrl-btn-danger" onclick="resetNodes()">↺ Reset</button>
   </div>
   <!-- Les files les pinta updateProgress(), una per instrument. -->
